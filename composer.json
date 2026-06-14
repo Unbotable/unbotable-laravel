@@ -33,7 +33,7 @@
     "require-dev": {
         "larastan/larastan": "^2.9|^3.0",
         "laravel/pint": "^1.18",
-        "nesbot/carbon": ">=3.8 <3.12",
+        "nesbot/carbon": ">=3.8 <3.13",
         "orchestra/testbench": "^9.0|^10.0|^11.0",
         "phpunit/phpunit": "^10.5|^11.0|^12.0"
     },
