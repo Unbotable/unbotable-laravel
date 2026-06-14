@@ -1,0 +1,74 @@
+{
+    "name": "unbotable/unbotable-laravel",
+    "description": "Laravel integration for Unbotable — privacy-respecting bot and spam protection",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://unbotable.com",
+    "keywords": [
+        "laravel",
+        "bot-protection",
+        "spam",
+        "captcha",
+        "recaptcha-alternative",
+        "privacy",
+        "security",
+        "honeypot"
+    ],
+    "authors": [
+        {
+            "name": "Powered by Tomorrow",
+            "email": "unbotable@poweredbytomorrow.com",
+            "homepage": "https://unbotable.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/unbotable/unbotable-laravel/issues",
+        "source": "https://github.com/unbotable/unbotable-laravel"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^2.9|^3.0",
+        "laravel/pint": "^1.18",
+        "nesbot/carbon": ">=3.8 <3.12",
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.5|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Unbotable\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Unbotable\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "@php vendor/bin/phpunit",
+        "lint": "@php vendor/bin/pint --test",
+        "fix": "@php vendor/bin/pint",
+        "analyse": "@php vendor/bin/phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Unbotable\\Laravel\\UnbotableServiceProvider"
+            ],
+            "aliases": {
+                "Unbotable": "Unbotable\\Laravel\\Facades\\Unbotable"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
