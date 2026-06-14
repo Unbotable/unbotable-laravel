@@ -35,7 +35,7 @@ even if Unbotable is unreachable you keep a baseline of protection.
 ## Requirements
 
 - PHP 8.2+
-- Laravel 11, 12, or 13
+- Laravel 12 or 13
 
 ## Installation
 
