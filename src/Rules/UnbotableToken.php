@@ -26,7 +26,7 @@ class UnbotableToken implements ValidationRule
             return;
         }
 
-        if ($payload['verdict'] === 'block') {
+        if (($payload['verdict'] ?? 'block') !== 'pass') {
             $fail('Request could not be verified. Please try again.');
         }
     }

@@ -25,7 +25,7 @@ In scope: the package's token validation, replay throttle, honeypot and
 timestamp floors, PoW verification, and anything that lets an automated request
 be treated as human.
 
-Out of scope: the behaviour of the central Unbotable service itself (report
+Out of scope: the behavior of the central Unbotable service itself (report
 those to the same address), and issues that require an already-compromised host
 application.
 
@@ -33,5 +33,5 @@ application.
 
 Unbotable is in **early alpha**. It is built to **fail open** — it will never
 block a real user because of its own bug — which also means a determined bot may
-get through today. Treat it as defence-in-depth, not a guarantee, and pin an
+get through today. Treat it as defense-in-depth, not a guarantee, and pin an
 exact version in production until a stable release.

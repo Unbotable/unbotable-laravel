@@ -12,7 +12,7 @@ assignees: ''
 
 <!-- A clear description of the bug. -->
 
-### Expected behaviour
+### Expected behavior
 
 <!-- What you expected instead. -->
 

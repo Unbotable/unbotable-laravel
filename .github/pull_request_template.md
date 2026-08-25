@@ -8,7 +8,7 @@
 
 - [ ] Tests pass — `composer test`
 - [ ] Code style is clean — `composer lint`
-- [ ] Static analysis is clean — `composer analyse`
+- [ ] Static analysis is clean — `composer analyze`
 - [ ] I added/updated tests for the change
 - [ ] I did **not** weaken the privacy posture (no PII collected, stored, or logged)
 

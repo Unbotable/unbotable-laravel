@@ -9,10 +9,10 @@ Run the same checks CI runs — all three must be green:
 ```bash
 composer test      # PHPUnit suite
 composer lint      # Laravel Pint (code style)  —  composer fix to auto-format
-composer analyse   # PHPStan (level 8)
+composer analyze   # PHPStan (level 8)
 ```
 
-Add or update tests for any behaviour you change. The middleware decision logic
+Add or update tests for any behavior you change. The middleware decision logic
 (`src/Middleware/ValidateUnbotableToken.php`) is the most important thing to keep
 covered.
 
